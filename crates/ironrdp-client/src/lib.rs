@@ -12,6 +12,7 @@
 pub mod app;
 pub mod clipboard;
 pub mod config;
+pub mod gpu_renderer;
 pub mod rdp;
 
 mod ws;
